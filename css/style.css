@@ -1,0 +1,202 @@
+.hero {
+    background-color: #0094CA;
+    color: white;
+    padding: 80px 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.hero h1 {
+    font-weight: bold;
+    color: white;
+}
+
+.hero img {
+    width: 200px;
+}
+
+.hero-text {
+    text-align: center;
+}
+
+.hero-text p {
+    margin-bottom: 20px;
+}
+
+.features-grid {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    padding: 60px;
+    flex-wrap: wrap;
+}
+
+.feature-item {
+    text-align: center;
+    color: #0094CA;
+}
+
+.features {
+    text-align: center;
+}
+
+.features img {
+    width: 200px;
+}
+
+.login {
+    color: white;
+    background-color: #1B28B5;
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin-right: 10px;
+}
+
+.register {
+    color: #0094CA;
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+.form-page{
+    background-color: #E6E6EA;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px;
+}
+
+.form {
+    background-color: #FFFFFF;
+    padding: 40px;
+    border-radius: 10px;
+    width: 95%;
+    max-width: 700px;
+}
+
+.form h2 {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.form-input {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.form-input input {
+    border: 1px solid;
+    border-color: black;
+}
+
+.btn-full {
+    width: 100%;
+    background-color: #1B28B5;
+    color: #FFFFFF;
+    border-radius: 10px;
+    border: none;
+    padding: 10px;
+}
+
+.form-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.form-center select {
+    max-width: 200px;
+    border: 1px solid;
+    border-color: black;
+}
+
+nav {
+    background-color: #0094CA;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    font-weight: bold;
+    font-size: 2vw;
+}
+
+.nav-pills li a {
+    font-size: 1.2vw;
+}
+
+body {
+    background-color: #E6E6EA;
+}
+
+.help {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.help a {
+    color: #0094CA;
+}
+
+.report-page {
+    padding: 40px;
+    background-color: #FFFFFF;
+}
+
+.transaction-table {
+    width: 100%;
+    color: black;
+}
+
+.transaction-table th {
+    background-color: #0094CA;
+    padding: 12px;
+    font-weight: bold;
+}
+
+.transaction-table td {
+    padding: 12px;
+}
+
+.chart {
+    margin-bottom: 40px;
+}
+
+
+@media (max-width: 800px) {
+    .hero {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .login, .register {
+        order: 2;
+    }
+
+    .hero-img {
+        order: 1;
+    }
+
+    .form-row {
+        flex-direction: column;
+    }
+
+    .transaction-table td {
+        padding: 3px;
+    }
+
+    .report-page {
+        padding: 15px;
+    }
+}

@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "code": "GBP",
+        "name": "Great British Pounds",
+        "symbol": "£"
+    },
+    {
+        "id": 2,
+        "code": "USD",
+        "name": "United States Dollars",
+        "symbol": "$"
+    },
+    {
+        "id": 3,
+        "code": "EUR",
+        "name": "Euros",
+        "symbol": "€"
+    },
+        {
+        "id": 4,
+        "code": "CNY",
+        "name": "Chinese Yuan",
+        "symbol": "¥"
+    }
+]
